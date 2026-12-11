@@ -153,7 +153,7 @@ ON o.order_id = oi.order_id
 JOIN customers c
 ON c.cust_id = o.cust_id;
 
------//TASK-9 Show product_name, name of customer, order date with quantity and price//------------
+-----//TASK-8 Show product_name, name of customer, order date with quantity and price//------------
 SELECT 
 c.cust_name AS Customer_Name,
 p.product_name,  
@@ -172,7 +172,7 @@ ON o.order_id = oi.order_id
 JOIN customers c
 ON c.cust_id = o.cust_id;
 
------//TASK-10 Show product_name, name of customer,---------------------------
+-----//TASK-9 Show product_name, name of customer,---------------------------
 ---order date with quantity, price and total billing amount//------------
 SELECT 
 c.cust_name AS Customer_name,
@@ -193,7 +193,7 @@ ON o.order_id = oi.order_id
 JOIN customers c
 ON c.cust_id = o.cust_id;
 
------//TASK-11 Show product_name, name of customer,---------------------------
+-----//TASK-10 Show product_name, name of customer,---------------------------
 ---order date with quantity, price and total billing amount
 ---------only for RAJU//------------
 SELECT 
@@ -217,7 +217,7 @@ ON c.cust_id = o.cust_id
 
 WHERE c.cust_name = 'Raju';
 
------//TASK-12 Show total amount of purchase done by each customers//------------
+-----//TASK-11 Show total amount of purchase done by each customers//------------
 SELECT 
 c.cust_name AS Customer_name,
 SUM((oi.quantity*p.product_price)) AS Total_Purchase
@@ -234,7 +234,7 @@ ON c.cust_id = o.cust_id
 
 GROUP BY c.cust_name;
 
------//TASK-13 Show total quantities of products purchased by each customers//------------
+-----//TASK-12 Show total quantities of products purchased by each customers//------------
 SELECT 
 c.cust_name AS Customer_name,
 SUM(oi.quantity) AS Total_Quantity
@@ -251,7 +251,7 @@ ON c.cust_id = o.cust_id
 
 GROUP BY c.cust_name;
 
------//TASK-14 Find total quantities purchased for each product//------------
+-----//TASK-13 Find total quantities purchased for each product//------------
 SELECT 
 p.product_name,
 SUM(oi.quantity) AS Quantity_of_product
